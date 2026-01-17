@@ -1,0 +1,15 @@
+{
+    "api_url": "https://gsmd.336699bet.com",
+    "log_url": "http://fetch.336699bet.com",
+    "operator_code": "ff1i",
+    "secret_key": "f18cc2062ac159835dea172a458201d7",
+    "main_agent": "ff1i",
+    "providers": {
+        "AG": {"name": "PLAYACE"},
+        "WB": {"name": "WBET"},
+        "JK": {"name": "JOKER"},
+        "PR": {"name": "PRAGMATIC"},
+        "GE": {"name": "EVOLUTION"},
+        "SU": {"name": "SUPER SPADE"}
+    }
+}
